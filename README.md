@@ -268,5 +268,3 @@ Cada recurso conserva su propia licencia y condiciones de uso.
 Proyecto de [**jsersan**](https://github.com/jsersan).
 
 Licencia: [MIT](LICENSE). Cubre el código propio del repositorio. Los **datos** de Open Data Euskadi y `datoscapitales.json` no se incluyen en esa licencia y pueden tener la suya (ver [Los datos](#los-datos)).
-
-Licencia: [MIT](LICENSE). Cubre el código propio del repositorio. Los **datos** de Open Data Euskadi y `datoscapitales.json` no se incluyen en esa licencia y pueden tener la suya (ver [Los datos](#los-datos)).
